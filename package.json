@@ -51,7 +51,7 @@
   },
   "packageManager": "pnpm@12.23.0",
   "devDependencies": {
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.9.10"
   }
 }

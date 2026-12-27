@@ -186,7 +186,7 @@ importers:
   .:
     devDependencies:
       lint-staged:
-        specifier: ^17.6.3
+        specifier: ^17.7.1
         version: 17.7.1
       prettier:
         specifier: ^3.9.10
